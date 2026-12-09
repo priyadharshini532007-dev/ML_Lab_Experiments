@@ -1,0 +1,12 @@
+Mean (mm): 249.987
+Variance (mm^2): 0.618
+Standard deviation (mm): 0.786
+
+Outside tolerance: 15 of 1500 (1.0%)
+Theoretical % outside tolerance: 1.09
+Within 1 sigma: 67.13 %
+Within 2 sigma: 96.2 %
+Within 3 sigma: 99.67 %
+
+Cp  = 0.848
+Cpk = 0.843

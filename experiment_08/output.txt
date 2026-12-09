@@ -1,0 +1,4 @@
+Signal to noise ratio (dB): 0.76
+
+Peaks in clean spectrum (Hz, amplitude): (array([ 30.,  80., 200.]), array([2. , 1. , 0.6]))
+Peaks in noisy spectrum (Hz, amplitude): (array([ 30.,  80., 200.]), array([1.951, 0.956, 0.668]))

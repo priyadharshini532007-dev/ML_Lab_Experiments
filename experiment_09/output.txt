@@ -1,0 +1,24 @@
+Feature averages per condition (0 = healthy, 1 = faulty):
+Label              0      1
+Mean          -0.000  0.007
+Std            0.723  0.736
+RMS            0.723  0.737
+Peak           2.287  2.480
+Crest          3.164  3.366
+Kurtosis      -0.571 -0.508
+HighFreqShare  0.738  0.744
+
+Test accuracy: 0.925
+5-fold cross-validation accuracy: [0.938 0.938 0.969 0.906 0.969]
+Confusion matrix:
+[[19  1]
+ [ 2 18]]
+
+Single-feature accuracy (5-fold CV):
+RMS 0.819
+Std 0.812
+Kurtosis 0.762
+HighFreqShare 0.762
+Peak 0.712
+Mean 0.669
+Crest 0.619

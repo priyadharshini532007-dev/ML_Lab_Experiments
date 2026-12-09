@@ -1,0 +1,38 @@
+Training samples: 105 | Testing samples: 45
+
+Class prior probabilities: [0.333 0.333 0.333]
+Mean of each feature per class:
+[[5.   3.43 1.44 0.23]
+ [5.96 2.76 4.28 1.33]
+ [6.71 3.02 5.68 2.06]]
+
+First 6 test flowers: actual -> predicted, probabilities
+versicolor -> versicolor [0. 1. 0.]
+versicolor -> versicolor [0. 1. 0.]
+virginica -> virginica [0. 0. 1.]
+setosa -> setosa [1. 0. 0.]
+versicolor -> versicolor [0. 1. 0.]
+setosa -> setosa [1. 0. 0.]
+
+Least confident predictions:
+actual: virginica | predicted: virginica | probabilities: [0.    0.393 0.607]
+actual: versicolor | predicted: versicolor | probabilities: [0.    0.745 0.255]
+actual: virginica | predicted: virginica | probabilities: [0.    0.255 0.745]
+
+Accuracy: 0.9778
+
+Classification report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.94      1.00      0.97        15
+   virginica       1.00      0.93      0.97        15
+
+    accuracy                           0.98        45
+   macro avg       0.98      0.98      0.98        45
+weighted avg       0.98      0.98      0.98        45
+
+Confusion matrix:
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  1 14]]

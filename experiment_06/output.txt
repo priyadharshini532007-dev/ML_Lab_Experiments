@@ -1,0 +1,32 @@
+Dice mean: 3.523 | theory 3.5
+Marks mean: 64.796 | theory 65
+Marks std: 12.002 | theory 12
+Defective mean: 4.485 | theory 15 x 0.3 = 4.5
+Defective std: 1.784 | theory 1.775
+
+DICE: face, observed, theory
+1 0.1657 0.1667
+2 0.1597 0.1667
+3 0.164 0.1667
+4 0.1745 0.1667
+5 0.1687 0.1667
+6 0.1675 0.1667
+
+BINOMIAL: k, observed, theory
+0 0.0058 0.0047
+1 0.0318 0.0305
+2 0.0948 0.0916
+3 0.169 0.17
+4 0.2165 0.2186
+5 0.1987 0.2061
+6 0.15 0.1472
+7 0.087 0.0811
+8 0.0328 0.0348
+
+P(marks > 80): theory 0.1056 | sample 0.1045
+
+EFFECT OF SAMPLE SIZE (dice, probability of rolling a 6)
+n = 30 -> 0.2333 | theory 0.1667
+n = 300 -> 0.17 | theory 0.1667
+n = 3000 -> 0.162 | theory 0.1667
+n = 30000 -> 0.1668 | theory 0.1667

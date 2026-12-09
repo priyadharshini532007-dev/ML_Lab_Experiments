@@ -1,0 +1,46 @@
+Original points:
+ [[1.  1. ]
+ [4.  1. ]
+ [2.5 4. ]
+ [1.  1. ]]
+
+Rotated (30 deg):
+ [[0.366 1.366]
+ [2.964 2.866]
+ [0.165 4.714]
+ [0.366 1.366]]
+
+Scaled (1.5, 0.5):
+ [[1.5  0.5 ]
+ [6.   0.5 ]
+ [3.75 2.  ]
+ [1.5  0.5 ]]
+
+Reflected (Y-axis):
+ [[-1.   1. ]
+ [-4.   1. ]
+ [-2.5  4. ]
+ [-1.   1. ]]
+
+Sheared (0.5):
+ [[1.   1.5 ]
+ [4.   3.  ]
+ [2.5  5.25]
+ [1.   1.5 ]]
+
+SIDE LENGTHS AND AREA
+Original | sides: [3.    3.354 3.354] | area: 4.5
+Rotation | sides: [3.    3.354 3.354] | area: 4.5
+Scaling | sides: [4.5   2.704 2.704] | area: 3.375
+Reflection | sides: [3.    3.354 3.354] | area: 4.5
+Shear | sides: [3.354 2.704 4.039] | area: 4.5
+
+EFFECT OF CHANGING PARAMETERS ON THE POINT (4, 1)
+Rotate 0 deg -> [4. 1.]
+Rotate 45 deg -> [2.121 3.536]
+Rotate 90 deg -> [-1.  4.]
+Rotate 180 deg -> [-4. -1.]
+Scale both axes by 0.5 -> [2.  0.5]
+Scale both axes by 1 -> [4 1]
+Scale both axes by 2 -> [8 2]
+Scale both axes by 3 -> [12  3]

@@ -1,0 +1,16 @@
+Dataset shape: (1797, 64) | classes: 10
+Pixel value range: 0.0 to 16.0
+
+PCA components kept for 90% variance: 31 of 64
+Variance explained by first 3 components: [0.121  0.0954 0.0848]
+
+MODEL COMPARISON
+All 64 pixels   | accuracy: 0.9667 | precision: 0.9674 | recall: 0.9668
+PCA components  | accuracy: 0.9578 | precision: 0.9586 | recall: 0.958
+
+First 5 test digits: actual, predicted, confidence
+2 2 1.0
+7 7 0.694
+2 2 0.788
+3 3 0.98
+8 1 0.629

@@ -1,0 +1,44 @@
+PHONE DATASET
+    Phone  Battery  RAM  Price
+0    Nova     4000    4     12
+1   Orbit     5000    8     20
+2   Pulse     4500    6     16
+3   Quark     6000   12     30
+4  Zenith     3500    4     10
+5    Vega     5500    8     25
+
+PHONE VECTORS
+Nova : [4000    4   12]
+Orbit : [5000    8   20]
+Pulse : [4500    6   16]
+Quark : [6000   12   30]
+Zenith : [3500    4   10]
+Vega : [5500    8   25]
+
+EUCLIDEAN DISTANCES (raw values)
+Nova - Orbit : 1000.04
+Nova - Pulse : 500.02
+Nova - Quark : 2000.1
+Nova - Zenith : 500.0
+Nova - Vega : 1500.06
+Orbit - Pulse : 500.02
+Orbit - Quark : 1000.06
+Orbit - Zenith : 1500.04
+Orbit - Vega : 500.02
+Pulse - Quark : 1500.08
+Pulse - Zenith : 1000.02
+Pulse - Vega : 1000.04
+Quark - Zenith : 2500.09
+Quark - Vega : 500.04
+Zenith - Vega : 2000.06
+
+MOST SIMILAR PAIR: Nova and Zenith | Distance: 500.0
+MOST DISSIMILAR PAIR: Quark and Zenith | Distance: 2500.09
+
+EUCLIDEAN DISTANCES (min-max scaled)
+MOST SIMILAR PAIR: Nova and Zenith | Distance: 0.224
+MOST DISSIMILAR PAIR: Quark and Zenith | Distance: 1.732
+
+EFFECT OF ADDING A FEATURE (Nova vs Pulse)
+Distance with 3 features: 500.02
+Distance with 4 features: 500.28

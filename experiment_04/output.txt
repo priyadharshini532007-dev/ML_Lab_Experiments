@@ -1,0 +1,10 @@
+Data shape: (178, 13)
+
+Covariance matrix shape: (13, 13)
+
+First 5 eigenvalues: [4.732 2.511 1.454 0.924 0.858]
+Explained variance ratio (first 5): [0.362  0.1921 0.1112 0.0707 0.0656]
+Cumulative variance (first 5): [0.362  0.5541 0.6653 0.736  0.8016]
+
+scikit-learn variance ratio: [0.362  0.1921]
+Components needed for 90% variance: 8
