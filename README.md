@@ -23,7 +23,7 @@ Screenshots-style renders of each run are in [terminal_outputs/](terminal_output
 
 ## Lab document
 
-The full lab record is in [docs/CH.SC.U4CYS25026_ML_Experiments.docx](docs/CH.SC.U4CYS25026_ML_Experiments.docx).
+The lab record with real terminal output screenshots is [docs/CH.SC.U4CYS25026_ML_Experiments_with_output_screenshots.docx](docs/CH.SC.U4CYS25026_ML_Experiments_with_output_screenshots.docx). The original is  [docs/CH.SC.U4CYS25026_ML_Experiments.docx](docs/CH.SC.U4CYS25026_ML_Experiments.docx).
 
 ## Setup
 
