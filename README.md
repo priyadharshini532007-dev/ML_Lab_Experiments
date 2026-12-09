@@ -17,6 +17,10 @@ Exploring Linear Algebra, Probability & Statistics: hands-on Python experiments 
 | 9 | Bearing Fault Detection Using Vibration Signals | [experiment_09.py](experiment_09/experiment_09.py) | [output.txt](experiment_09/output.txt) | [1](images/experiment_09_fig1.png), [2](images/experiment_09_fig2.png) |
 | 10 | Complete ML Pipeline – From Raw Data to Classification | [experiment_10.py](experiment_10/experiment_10.py) | [output.txt](experiment_10/output.txt) | [1](images/experiment_10_fig1.png), [2](images/experiment_10_fig2.png) |
 
+## Terminal outputs
+
+Screenshots-style renders of each run are in [terminal_outputs/](terminal_outputs/).
+
 ## Lab document
 
 The full lab record is in [docs/CH.SC.U4CYS25026_ML_Experiments.docx](docs/CH.SC.U4CYS25026_ML_Experiments.docx).
